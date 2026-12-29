@@ -12,7 +12,7 @@ import {
   ModalHeader,
   ModalOverlay,
 } from "@chakra-ui/react";
-import arrowDown from "../resources/images/arrow-down.png";
+import arrowDown from "../resources/images/arrow-down.webp";
 import ContainerInfo from "./ContainerInfo";
 import ContactForm from "./ContactForm";
 import Logo from "./Logo";
@@ -91,7 +91,7 @@ export default function Section7() {
           position="relative"
         >
           Contact Hear
-          <Image src={arrowDown} position="absolute" right="-70px" top="0" />
+          <Image loading="lazy" src={arrowDown} position="absolute" right="-70px" top="0" />
         </Heading>
         <ContactForm
           onChange={handleChange}

@@ -1,6 +1,6 @@
 import { Flex, Center, Image } from "@chakra-ui/react";
-import bgImage from "../resources/images/home-bg.jpg";
-import deliveryMan from "../resources/images/delivery-man.png";
+import bgImage from "../resources/images/home-bg.webp";
+import deliveryMan from "../resources/images/delivery-man.webp";
 import Logo from "./Logo";
 import ButtonsContainer from "./ButtonsContainer";
 import TittleS1 from "./TittleS1";

@@ -1,10 +1,12 @@
 import { Flex } from "@chakra-ui/react";
-import BgVideo from "../resources/images/video-bg.png";
+import BgVideo from "../resources/images/video-bg.webp";
 import ButtonPlay from "./ButtonPlay";
 import BookOnline from "./BookOnline";
 import AboutSharePizza from "./AboutSharePizza";
+import useNearViewport from "./useNearViewport";
 
 export default function Section5() {
+  const [bgRef, isNear] = useNearViewport();
   const phoneNumber = "01 234 567 785 542";
 
   return (
@@ -29,7 +31,8 @@ export default function Section5() {
           "space-between",
         ]}
         position="relative"
-        bgImg={`url(${BgVideo})`}
+        ref={bgRef}
+        bgImg={isNear ? `url(${BgVideo})` : undefined}
         color="white"
         h="510px"
         borderRadius={["none", "none", "none", "2xl", "2xl"]}

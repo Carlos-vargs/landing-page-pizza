@@ -1,6 +1,6 @@
 import { Center, Heading, Image, Text } from "@chakra-ui/react";
 import ShareSocialNetworks from "./ShareSocialNetworks";
-import pizza from "../resources/images/share-pizza.png";
+import pizza from "../resources/images/share-pizza.webp";
 import FacebookIcon from "../resources/icons/FacebookIcon";
 import GithubIcon from "../resources/icons/GithubIcon";
 import InstagramIcon from "../resources/icons/InstagramIcon";
@@ -65,7 +65,7 @@ export default function AboutSharePizza() {
       <Center>
         <ShareSocialNetworks data={socialNetworks} gap="20px" />
       </Center>
-      <Image
+      <Image loading="lazy" htmlWidth="1006" htmlHeight="276"
         src={pizza}
         mx="auto"
         objectFit="contain"

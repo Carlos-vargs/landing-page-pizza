@@ -1,4 +1,4 @@
-import LogoImage from "../resources/images/don-pizzon-logo.png";
+import LogoImage from "../resources/images/don-pizzon-logo.webp";
 import { Box, Image } from "@chakra-ui/react";
 
 export default function Logo({ wSize, hSize, mtSize }) {

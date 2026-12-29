@@ -1,13 +1,16 @@
 import { Flex, Image } from "@chakra-ui/react";
-import ImageBg from "../resources/images/facts-bg.jpg";
-import pizzaIngredients from "../resources/images/pizza-ingredients.png";
+import ImageBg from "../resources/images/facts-bg.webp";
+import pizzaIngredients from "../resources/images/pizza-ingredients.webp";
 import InfoContainer from "./InfoContainer";
+import useNearViewport from "./useNearViewport";
 
 export default function Section3() {
+  const [bgRef, isNear] = useNearViewport();
   return (
     <Flex
       position="relative"
-      bgImg={`url(${ImageBg})`}
+      ref={bgRef}
+      bgImg={isNear ? `url(${ImageBg})` : undefined}
       color="white"
       w="full"
       h={["1460px", "1460px", "1460px", "800px", "800px"]}
@@ -25,7 +28,7 @@ export default function Section3() {
       py="108px"
       flexDirection={["column", "column", "column", "row", "row"]}
     >
-      <Image
+      <Image loading="lazy"
         position="absolute"
         left={["50%", "50%", "50%", "200px", "200px"]}
         src={pizzaIngredients}

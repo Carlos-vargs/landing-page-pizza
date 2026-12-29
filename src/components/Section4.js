@@ -1,5 +1,5 @@
 import { Flex, Heading, Image, SimpleGrid, Text } from "@chakra-ui/react";
-import pizzaImage from "../resources/images/pizza.png";
+import pizzaImage from "../resources/images/pizza.webp";
 import CardServiceS4 from "./CardServiceS4";
 import MoneyIcon from "../resources/icons/MoneyIcon";
 import ShoppingCarIcon from "../resources/icons/ShoppingCarIcon";
@@ -94,7 +94,7 @@ export default function Section4() {
           ))}
         </SimpleGrid>
       </Flex>
-      <Image
+      <Image loading="lazy" htmlWidth="600" htmlHeight="450"
         src={pizzaImage}
         objectFit="contain"
         data-aos={userScreen > nonAnimatedScreen ? "fade-right" : "none"}

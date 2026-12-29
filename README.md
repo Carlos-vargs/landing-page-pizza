@@ -1,70 +1,67 @@
-# Getting Started with Create React App
+# Don Pizzon — Pizzeria Landing Page
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Responsive landing page for a pizzeria: hero, ingredients, pricing, party packages, online booking and a contact form.
 
-## Available Scripts
+## Screenshots
 
-In the project directory, you can run:
+| Desktop (1440 px) | Mobile (390 px) |
+| :---: | :---: |
+| <img src="docs/screenshots/desktop.webp" alt="Desktop view" width="640"> | <img src="docs/screenshots/mobile.webp" alt="Mobile view" width="200"> |
 
-### `yarn start`
+<details>
+<summary>Full page</summary>
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+| Desktop | Mobile |
+| :---: | :---: |
+| <img src="docs/screenshots/desktop-full.webp" alt="Full page on desktop" width="600"> | <img src="docs/screenshots/mobile-full.webp" alt="Full page on mobile" width="240"> |
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+</details>
 
-### `yarn test`
+## Features
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- Hero with call-to-action buttons
+- Ingredients and statistics sections
+- Party package cards
+- Scroll animations
+- Contact form and social sharing
 
-### `yarn build`
+## Tech stack
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+React 18 · Create React App · Chakra UI · Framer Motion · AOS
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Project structure
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```text
+.
+├── public/                # HTML template and manifest
+└── src/
+    ├── components/        # Page sections (Section1–7), cards, navigation
+    │   └── useNearViewport.js  # Lazy loading for background images
+    ├── resources/
+    │   ├── icons/         # SVG icons
+    │   └── images/        # Photos and logo (WebP)
+    ├── styles/            # Animations
+    ├── theme/             # Chakra UI theme (colors, fonts, breakpoints)
+    └── App.js             # Providers and AOS setup
+```
 
-### `yarn eject`
+## Getting started
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+```bash
+yarn install
+yarn start      # http://localhost:3000
+yarn build      # production build in build/
+```
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## Image loading
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+- Images are served as WebP, and oversized originals were resized.
+- Off-screen images use native `loading="lazy"` with intrinsic dimensions to avoid layout shift.
+- Off-screen background images load through the `useNearViewport` hook (`IntersectionObserver`).
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+Image data downloaded on first load, measured on a local production build without scrolling:
 
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `yarn build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+| Viewport | Before | After |
+| --- | ---: | ---: |
+| Desktop 1440×900 | 3,221 KB | 254 KB |
+| Mobile 390×844 | 3,221 KB | 208 KB |
