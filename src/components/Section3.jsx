@@ -28,7 +28,7 @@ export default function Section3() {
       py="108px"
       flexDirection={["column", "column", "column", "row", "row"]}
     >
-      <Image loading="lazy"
+      <Image alt="Pizza with its ingredients" loading="lazy"
         position="absolute"
         left={["50%", "50%", "50%", "200px", "200px"]}
         src={pizzaIngredients}

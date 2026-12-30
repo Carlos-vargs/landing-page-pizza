@@ -14,6 +14,7 @@ export default function Footer() {
   const socialNetworks = [
     {
       socialNetwork: "Facebook",
+      url: "https://www.facebook.com/nccarlosvargas",
       iconSvg: <FacebookIcon />,
       pl: "6px",
     },
@@ -47,7 +48,7 @@ export default function Footer() {
           wSize={["160px", "160px", "160px", "200px", "200px"]}
           hSize={"auto"}
         />
-        <Text as="h6" mt="16px" fontSize="12px">
+        <Text as="p" mt="16px" fontSize="12px">
           {motto}
         </Text>
         <ContainerSocialNetworks

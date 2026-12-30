@@ -16,7 +16,7 @@ export default function ScoreReviews({ score, title }) {
       ]}
       borderTopRightRadius="0px"
     >
-      <Text as="h4" fontSize="42px" fontWeight="500">
+      <Text as="p" fontSize="42px" fontWeight="500">
         {score}+
       </Text>
       <Text>{title}</Text>

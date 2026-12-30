@@ -91,7 +91,7 @@ export default function Section7() {
           position="relative"
         >
           Contact Hear
-          <Image loading="lazy" src={arrowDown} position="absolute" right="-70px" top="0" />
+          <Image alt="" loading="lazy" src={arrowDown} position="absolute" right="-70px" top="0" />
         </Heading>
         <ContactForm
           onChange={handleChange}
@@ -104,7 +104,7 @@ export default function Section7() {
             type="submit"
             marginBlockStart="20px"
             marginInline={["auto", "auto", "auto", "0px", "0px"]}
-            color="ferrariRed.900"
+            color="#D11F00"
             _hover={{
               color: "white",
               _after: { left: 0 },
@@ -135,7 +135,7 @@ export default function Section7() {
                 type="submit"
                 marginBlockStart="20px"
                 marginInline={["auto", "auto", "auto", "0px", "0px"]}
-                color="ferrariRed.900"
+                color="#D11F00"
                 _hover={{
                   color: "white",
                   _after: { left: 0 },

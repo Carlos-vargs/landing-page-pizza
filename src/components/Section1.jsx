@@ -28,7 +28,7 @@ export default function Section1() {
       >
         <TittleS1 />
       </Center>
-      <Image
+      <Image alt="Delivery man holding a pizza"
         src={deliveryMan}
         objectFit="cover"
         w={["380px", "380px", "350px", "480px", "540px"]}

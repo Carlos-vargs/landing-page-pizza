@@ -13,7 +13,7 @@ export default function ContainerSocialNetworks({ data, mtSize, gap }) {
           display="flex"
           w="20px"
           h="20px"
-          title={e.socialNetwork}
+          title={e.socialNetwork} aria-label={e.socialNetwork}
         >
           {e.iconSvg}
         </Link>

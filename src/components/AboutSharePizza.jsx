@@ -11,6 +11,7 @@ export default function AboutSharePizza() {
     {
       id: "3f15021c-9da5-4e2f-8f96-dd814f0f563b",
       socialNetwork: "Facebook",
+      url: "https://www.facebook.com/nccarlosvargas",
       iconSvg: <FacebookIcon />,
       pl: "6px",
     },
@@ -65,7 +66,7 @@ export default function AboutSharePizza() {
       <Center>
         <ShareSocialNetworks data={socialNetworks} gap="20px" />
       </Center>
-      <Image loading="lazy" htmlWidth="1006" htmlHeight="276"
+      <Image alt="Fresh pizza ingredients" loading="lazy" htmlWidth="1006" htmlHeight="276"
         src={pizza}
         mx="auto"
         objectFit="contain"

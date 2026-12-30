@@ -39,7 +39,7 @@ export default function CardCombos({ data }) {
           <Button
             variant="outline"
             width="190px"
-            color="ferrariRed.900"
+            color="#D11F00"
             _hover={{
               color: "white",
               _after: { left: 0 },

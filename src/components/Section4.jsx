@@ -94,7 +94,7 @@ export default function Section4() {
           ))}
         </SimpleGrid>
       </Flex>
-      <Image loading="lazy" htmlWidth="600" htmlHeight="450"
+      <Image alt="Two pizzas" loading="lazy" htmlWidth="600" htmlHeight="450"
         src={pizzaImage}
         objectFit="contain"
         data-aos={userScreen > nonAnimatedScreen ? "fade-right" : "none"}

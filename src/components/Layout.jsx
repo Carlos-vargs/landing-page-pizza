@@ -5,7 +5,7 @@ export default function Layout({ children }) {
   return (
     <>
       <NavMenu />
-      {children}
+      <main>{children}</main>
       <Footer />
     </>
   );

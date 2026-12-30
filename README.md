@@ -70,3 +70,7 @@ Image data downloaded on first load, measured on a local production build withou
 | --- | ---: | ---: |
 | Desktop 1440×900 | 3,221 KB | 254 KB |
 | Mobile 390×844 | 3,221 KB | 208 KB |
+
+## Accessibility and SEO
+
+Lighthouse scores 100 in Accessibility and 100 in SEO, on mobile and desktop, measured on a local production build.
