@@ -27,7 +27,7 @@ Responsive landing page for a pizzeria: hero, ingredients, pricing, party packag
 
 ## Tech stack
 
-React 18 · Create React App · Chakra UI · Framer Motion · AOS
+React 19 · Vite 8 · Chakra UI 2 · Framer Motion 12 · AOS
 
 ## Project structure
 
@@ -36,21 +36,26 @@ React 18 · Create React App · Chakra UI · Framer Motion · AOS
 ├── public/                # HTML template and manifest
 └── src/
     ├── components/        # Page sections (Section1–7), cards, navigation
+    │   ├── Stack.jsx           # Vertical stack with margin spacing
     │   └── useNearViewport.js  # Lazy loading for background images
     ├── resources/
     │   ├── icons/         # SVG icons
     │   └── images/        # Photos and logo (WebP)
     ├── styles/            # Animations
     ├── theme/             # Chakra UI theme (colors, fonts, breakpoints)
-    └── App.js             # Providers and AOS setup
+    └── App.jsx            # Providers and AOS setup
 ```
 
 ## Getting started
 
+Requires Node.js 24 or newer (`.nvmrc` pins 26) and Yarn 1.
+
 ```bash
 yarn install
-yarn start      # http://localhost:3000
+yarn dev        # http://localhost:3000
 yarn build      # production build in build/
+yarn preview    # serve the production build
+yarn test       # Vitest smoke test
 ```
 
 ## Image loading

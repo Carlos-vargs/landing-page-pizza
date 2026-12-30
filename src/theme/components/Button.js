@@ -11,6 +11,7 @@ const Button = {
       fontFamily: "body",
     }),
     outline: (props) => ({
+      color: "white",
       borderRadius: "3xl",
       width: "170px",
       height: "50px",

@@ -1,4 +1,5 @@
-import { Flex, Stack, Text, Heading } from "@chakra-ui/react";
+import { Flex, Text, Heading } from "@chakra-ui/react";
+import Stack from "./Stack";
 import bgImage from "../resources/images/icon-bg.webp";
 
 export default function CardServicies({ title, description, iconSvg }) {
